@@ -3,7 +3,7 @@
 #   kategorier: ukraina, nato, norge, midtosten, afrika, verden
 # Neste linje er en kort tekst med egne ord.
 # Linjen «kilde: Navn på kilden | https://lenke» viser hvor opplysningene er hentet fra. Hver hendelse skal ha en kilde.
-# Linjer som starter med # vises ikke. Sist gjennomgått: 12.12.2026.
+# Linjer som starter med # vises ikke. Sist gjennomgått: 19.12.2026.
 
 ## 2022-02-24 | ukraina | Russland går til fullskala invasjon av Ukraina
 Russiske styrker angriper fra nord, øst og sør, blant annet mot Kyiv. Det er den største militære invasjonen i Europa siden andre verdenskrig.
@@ -181,6 +181,10 @@ kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire
 Russland og Ukraina går med på en våpenhvile på rundt 32 timer i påsken. Begge sider melder om brudd, og kampene fortsetter når den utløper.
 kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Russo-Ukrainian_truce
 
+## 2026-04-25 | afrika | Stor opprørsoffensiv i Mali
+JNIM og tuaregopprørere i FLA angriper flere byer samtidig, blant dem Kati nær Bamako. Forsvarsministeren blir drept, opprørerne tar Kidal, og JNIM erklærer blokade av Bamako.
+kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Mali_offensives
+
 ## 2026-07-08 | nato | NATO-toppmøtet i Ankara
 De allierte bekrefter forpliktelsen til felles forsvar, holder fast ved målet for forsvarsutgifter fra Haag-toppmøtet og lover fortsatt støtte til Ukraina.
 kilde: NATO | https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration
@@ -204,3 +208,11 @@ kilde: Times of Israel | https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as
 ## 2026-12-11 | ukraina | Enighet om våpenhvile i høytidene
 USA kunngjør at Russland har gått med på våpenhvile 31. desember–2. januar og 6.–8. januar. Kreml bekrefter, og Ukraina sier at landet støtter våpenhvilen. Samtidig blir en stor fangeutveksling avtalt.
 kilde: Reuters via GMA News | https://www.gmanetwork.com/news/topstories/world/1012394/russia-s-putin-agrees-to-a-holiday-ceasefire-in-ukraine/story/
+
+## 2026-12-14 | ukraina | Russland kunngjør tre våpenhviler i høytidene
+Våpenhvilen utvides til også å gjelde 24.–26. desember, i tillegg til 31. desember–2. januar og 6.–8. januar. Hver periode varer i 48 timer og skal omfatte både fronten og angrep langt bak linjene.
+kilde: PBS NewsHour (AP) | https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate
+
+## 2026-12-15 | ukraina | Krigens største fangeutveksling
+Over to dager utveksler Russland og Ukraina rundt tusen fanger hver ved grensen mellom Belarus og Ukraina, med USA og De forente arabiske emirater som meglere. Flere runder er varslet før nyttår.
+kilde: Al Jazeera | https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way
