@@ -1,4 +1,4 @@
-<!-- TEMASIDE: Langtidsplanen forklart. Sist gjennomgått 29.10.2026. -->
+<!-- TEMASIDE: Langtidsplanen forklart. Sist gjennomgått 02.01.2027. -->
 # Langtidsplanen forklart
 > Langtidsplanen er Stortingets plan for hvordan Forsvaret skal utvikles de neste tolv årene. Planen for 2025–2036 kalles «Forsvarsløftet» og er den største satsingen på Forsvaret i moderne tid. Her er hva den inneholder, og hva som er endret siden.
 
@@ -65,6 +65,16 @@ Regjeringen la 27. mars 2026 fram en styrket plan. Begrunnelsen var blant annet 
 - Planperioden for noen av tiltakene utvides til 2040.
 kilde: Regjeringen – 115 milliarder ekstra til langtidsplanen | https://www.regjeringen.no/en/whats-new/government-to-provide-additional-nok-115-billion-to-strengthen-long-term-defence-plan/id3155063/
 kilde: Regjeringen – Statsministerens innledning om endringene | https://www.regjeringen.no/no/aktuelt/statsministerens-innledning-pa-pressekonferanse-om-endringer-i-langtidsplanen-for-forsvarssektoren/id3155070/
+
+## Statsbudsjettet for 2027
+Regjeringen la 7. oktober 2026 fram forslaget til statsbudsjett for 2027, som følger opp langtidsplanen.
+!! 191,7 mrd | kroner til forsvarssektoren i 2027
+!! 3,4 % | av BNP til forsvar i 2027, ifølge regjeringens anslag
+!! 70 mrd | kroner i militær støtte til Ukraina, som er med i forsvarsbudsjettet
+- De største enkeltpostene er **nye ubåter** (7,7 mrd), **nye stridsvogner** (4,6 mrd) og **kampflyprogrammet** (3,3 mrd). Dagens fregatter får forlenget levetid.
+- I løpet av 2027 skal Forsvaret få om lag 750 flere ansatte, 900 flere reservister og 450 flere vernepliktige.
+kilde: Regjeringen – Foreslår å styrke forsvarsevnen med 6,5 milliarder kroner | https://www.regjeringen.no/no/aktuelt/foreslar-a-styrke-forsvarsevnen-med-65-milliarder-kroner/id3174288/
+kilde: Regjeringen – Et budsjett som trygger Norge i en utrygg tid | https://www.regjeringen.no/no/aktuelt/et-budsjett-som-trygger-norge-i-en-utrygg-tid/id3174614/
 
 ## Siste nytt om langtidsplanen og Forsvarets materiell
 :::nyheter langtidsplan, langtidsplanen, forsvarsløftet, long-term defence plan, long-term plan, forsvarsbudsjett, forsvarsbudsjettet, defence budget, defense budget, fregatt, fregatter, frigate, frigates, type 26, ubåt, ubåter, submarine, submarines, brigade finnmark, finnmark brigade, heimevernet, verneplikt, vernepliktige, nasams
