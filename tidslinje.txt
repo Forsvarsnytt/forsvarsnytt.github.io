@@ -3,7 +3,7 @@
 #   kategorier: ukraina, nato, norge, midtosten, afrika, verden
 # Neste linje er en kort tekst med egne ord.
 # Linjen «kilde: Navn på kilden | https://lenke» viser hvor opplysningene er hentet fra. Hver hendelse skal ha en kilde.
-# Linjer som starter med # vises ikke. Sist gjennomgått: 28.10.2026.
+# Linjer som starter med # vises ikke. Sist gjennomgått: 02.01.2027.
 
 ## 2022-02-24 | ukraina | Russland går til fullskala invasjon av Ukraina
 Russiske styrker angriper fra nord, øst og sør, blant annet mot Kyiv. Det er den største militære invasjonen i Europa siden andre verdenskrig.
@@ -180,3 +180,15 @@ kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire
 ## 2026-04-11 | ukraina | Kortvarig våpenhvile i påsken
 Russland og Ukraina går med på en våpenhvile på rundt 32 timer i påsken. Begge sider melder om brudd, og kampene fortsetter når den utløper.
 kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Russo-Ukrainian_truce
+
+## 2026-10-07 | norge | Forsvarsbudsjettet for 2027
+Regjeringen foreslår 191,7 milliarder kroner til forsvarssektoren i 2027, medregnet 70 milliarder i militær støtte til Ukraina. Forsvarsutgiftene anslås til 3,4 prosent av BNP.
+kilde: Regjeringen | https://www.regjeringen.no/no/aktuelt/foreslar-a-styrke-forsvarsevnen-med-65-milliarder-kroner/id3174288/
+
+## 2026-12-10 | midtosten | Eisenkot tar over etter Netanyahu
+Etter valget i oktober godkjenner Knesset en ny regjering ledet av Gadi Eisenkot, og Benjamin Netanyahu går over i opposisjon.
+kilde: Al Jazeera | https://aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm
+
+## 2026-12-15 | ukraina | Store fangeutvekslinger og våpenhviler i høytiden
+Etter samtaler i Abu Dhabi med USA og De forente arabiske emirater som meglere starter en serie fangeutvekslinger, og partene går med på korte våpenhviler rundt jul og nyttår.
+kilde: Al Jazeera | https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war

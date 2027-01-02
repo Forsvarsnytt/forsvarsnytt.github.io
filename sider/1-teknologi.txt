@@ -1,4 +1,4 @@
-<!-- TEMASIDE: Ny militærteknologi. Formatet er forklart øverst i undersider.py. Sist gjennomgått 29.10.2026. -->
+<!-- TEMASIDE: Ny militærteknologi. Formatet er forklart øverst i undersider.py. Sist gjennomgått 02.01.2027. -->
 # Ny militærteknologi
 > Krigen i Ukraina har blitt et testområde for ny militærteknologi. Nye droner, roboter, kunstig intelligens og laservåpen utvikles og forbedres i et tempo verden ikke har sett før, og det påvirker hvordan alle land, også Norge, bygger opp forsvaret sitt. Her er de viktigste nyvinningene, og siste nytt om utviklingen.
 
