@@ -3,7 +3,7 @@
 #   kategorier: ukraina, nato, norge, midtosten, afrika, verden
 # Neste linje er en kort tekst med egne ord.
 # Linjen «kilde: Navn på kilden | https://lenke» viser hvor opplysningene er hentet fra. Hver hendelse skal ha en kilde.
-# Linjer som starter med # vises ikke. Sist gjennomgått: 28.10.2026.
+# Linjer som starter med # vises ikke. Sist gjennomgått: 26.12.2026.
 
 ## 2022-02-24 | ukraina | Russland går til fullskala invasjon av Ukraina
 Russiske styrker angriper fra nord, øst og sør, blant annet mot Kyiv. Det er den største militære invasjonen i Europa siden andre verdenskrig.
@@ -180,3 +180,15 @@ kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire
 ## 2026-04-11 | ukraina | Kortvarig våpenhvile i påsken
 Russland og Ukraina går med på en våpenhvile på rundt 32 timer i påsken. Begge sider melder om brudd, og kampene fortsetter når den utløper.
 kilde: Wikipedia | https://en.wikipedia.org/wiki/2026_Russo-Ukrainian_truce
+
+## 2026-07-08 | nato | NATO-toppmøtet i Ankara
+De allierte bekrefter den felles forsvarsforpliktelsen i artikkel 5 og fortsatt støtte til Ukraina, og inngår avtaler om flernasjonale innkjøp i forsvarsindustrien.
+kilde: NATO | https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration
+
+## 2026-12-10 | midtosten | Eisenkot blir Israels statsminister
+Etter valget 27. oktober får Gadi Eisenkot flertall for en mindretallsregjering i Knesset, og Benjamin Netanyahu går av som statsminister.
+kilde: AP via CP24 | https://www.cp24.com/news/world/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/
+
+## 2026-12-24 | ukraina | Våpenhvile i julen
+Den første av tre korte våpenhviler som USA har meklet fram, trer i kraft. De neste er planlagt ved nyttår og ved ortodoks jul. Begge sider melder om brudd, men sier at våpenhvilen stort sett holder.
+kilde: Al Jazeera | https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes
